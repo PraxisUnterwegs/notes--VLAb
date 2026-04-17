@@ -32,7 +32,7 @@ class PEFTConfig:
 
 @PreTrainedConfig.register_subclass("smolvla2")
 @dataclass
-class SmolVLA2Config(PreTrainedConfig):
+class SmolVLA2Config(PreTrainedConfig):  # 参数类，里面是参数列表，全部放了参数的值，统一管理参数（解耦参数赋值），实际上是为 expert LLM 核心类服务的
     # Input / output structure.
     n_obs_steps: int = 1
     chunk_size: int = 50
